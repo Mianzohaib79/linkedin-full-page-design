@@ -1,0 +1,463 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+.lato-thin {
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.lato-light {
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.lato-regular {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.lato-bold {
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.lato-black {
+    font-family: "Lato", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.lato-thin-italic {
+    font-family: "Lato", sans-serif;
+    font-weight: 100;
+    font-style: italic;
+}
+
+.lato-light-italic {
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.lato-regular-italic {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.lato-bold-italic {
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.lato-black-italic {
+    font-family: "Lato", sans-serif;
+    font-weight: 900;
+    font-style: italic;
+}
+
+/* navber ///////////////////////////////////////////////////////////////////////////////////////////// */
+
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 3rem;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+.nav-links:hover {
+    color: rgb(28, 28, 152);
+}
+
+.nav-navber {
+    text-decoration: none;
+    color: black;
+    font-size: small;
+
+}
+
+.nav-navber:hover {
+    color: blue;
+}
+
+ul {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-img-input {
+    display: flex;
+    gap: 5px;
+}
+
+.input-nav {
+    padding: 5px 30px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    border: 1.4px solid gray;
+}
+
+.input-nav>input {
+    border: none;
+    outline: none;
+    justify-content: start;
+}
+
+.input-nav>i {
+    font-size: large;
+}
+
+.nav-links-2 {
+    border-left: 1px solid black;
+    padding-left: 10px;
+}
+
+.container-card {
+    height: 115vh;
+    background-color: rgb(230, 228, 228);
+    padding: 20px;
+    display: flex;
+    gap: 30px;
+
+}
+
+.card {
+    height: 33vh;
+    width: 300px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+
+.card>h3 {
+    margin: 20px;
+    word-spacing: 5px;
+}
+
+.list-card {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+.number {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.card-heading {
+    font-size: small;
+}
+
+.card-box {
+    display: flex;
+    gap: 5px;
+}
+
+.show-more {
+    display: flex;
+    gap: 5px;
+    padding-left: 16px;
+    padding-top: 20px;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.show-more>p {
+    font-size: small;
+}
+
+.card-1 {
+    width: 300px;
+    height: 39vh;
+    margin-top: 39px;
+    background: black url(assets/img-1.jpeg) no-repeat center/ cover;
+    border-radius: 8px;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+    padding-top: 1px;
+
+}
+
+.img-para1 {
+    width: 50%;
+    margin: 20px 0 8px 20px;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 3px;
+    background-color: goldenrod;
+}
+
+.img-para2 {
+    width: 38%;
+    font-size: 20px;
+    padding: 3px;
+    background-color: goldenrod;
+    margin: 0 0 0 20px;
+}
+
+.card-links {
+    width: 300px;
+    height: 25vh;
+    margin-top: 10px;
+    padding-top: 10px;
+}
+
+.para-1 {
+    display: flex;
+    justify-content: space-evenly;
+    font-size: small;
+    margin-bottom: 10px;
+
+}
+
+.para-2 {
+    display: flex;
+    justify-content: space-between;
+    font-size: small;
+    margin-bottom: 10px;
+}
+
+.para-3 {
+    display: flex;
+    justify-content: space-between;
+    font-size: small;
+}
+
+.text:hover {
+    color: blue;
+    cursor: pointer;
+}
+
+.last-link {
+    display: flex;
+    margin-top: 20px;
+    padding-left: 25px;
+}
+
+.LinkedIn {
+    font-weight: bolder;
+    color: rgb(41, 41, 234);
+}
+
+.pending-invitation {
+    background-color: white;
+    width: 100%;
+    height: 8vh;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    font-weight: 600;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+    font-size: 14px;
+}
+
+.card-section {
+    background-color: white;
+    width: 70vw;
+    height: 100vh;
+    margin-top: 1rem;
+    border-radius: 7px;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+
+.pending-invitation-2 {
+    background-color: white;
+    height: 8vh;
+    width: 70vw;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.card-profile {
+    width: 23%;
+    height: 16rem;
+    margin: 10px 0 0 10px;
+    border-radius: 6px;
+    transition: all .5s ease-in-out;
+    border: 1px solid lightgray;
+}
+
+.card-profile:hover {
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+
+.card-img {
+    background: black url(assets/bg1.jpg)no-repeat center/ cover;
+    height: 12vh;
+    border-radius: 5px;
+}
+
+
+
+.img-dp {
+    width: auto;
+    text-align: center;
+}
+
+.img-dp>img {
+    border-radius: 100%;
+    margin-top: 18px;
+}
+
+.rimsha {
+    text-align: center;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.Professional {
+    text-align: center;
+    font-size: small;
+    color: black
+}
+
+.designer {
+    text-align: center;
+    font-size: 11px;
+    color: black
+}
+
+.based {
+    text-align: center;
+    font-size: 10px;
+    color: black;
+    margin-top: 10px;
+}
+
+.button {
+    border: 1px solid blue;
+    padding: 5px 30px;
+    border-radius: 30px;
+    color: blue;
+    transition: all 0.5s ease-in-out;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.button:hover {
+    background-color: rgb(51, 51, 216);
+    color: white;
+}
+
+.card-flex {
+    display: flex;
+
+}
+
+.index-2 {
+    text-decoration: none;
+    color: blue;
+    transition: all 0.5s ease-in-out;
+
+}
+
+.index-2:hover {
+    color: white;
+
+}
+
+/* footer//////////////////////////////////////////////////////////////////////////////////////////// */
+.footer {
+    background-color: white;
+    height: 82vh;
+    /* margin-bottom: 10px; */
+}
+
+.list-link-1 {
+    flex-direction: column;
+}
+
+.section-bottom {
+    list-style: none;
+    flex-direction: column;
+    text-decoration: none;
+    color: black;
+    /* margin-top: 20px; */
+}
+
+.section-bottom:hover {
+    color: blue;
+}
+
+.footer-link {
+    list-style: none;
+    flex-direction: column;
+
+}
+
+.footer-link:hover {
+    color: blue;
+}
+
+.footer-link2 {
+    list-style: none;
+    flex-direction: column;
+
+}
+
+.footer-list {
+    flex-direction: column;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+
+}
+
+.footer-heading {
+    margin-bottom: 20px;
+}
+
+.footer-copyright {
+    text-align: center;
+    margin-top: 80px;
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
+
+.footer-para {
+    text-align: center;
+    background-color: gray;
+    padding: 7px;
+    color: white;
+    margin-top: 30px;
+}
+
+a {
+    text-decoration: none;
+}
